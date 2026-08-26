@@ -1,0 +1,45 @@
+.changeset/redacted-query-strings.md
+  s_4f68abcfada930::t_a97e1306ca08b2 1-10
+packages/config/src/__tests__/convert.test.ts
+  s_4f68abcfada930::t_c3f4e64d164e85 60,79
+packages/config/src/__tests__/schema.test.ts
+  s_4f68abcfada930::t_57a7f32642760b 465-492
+packages/config/src/convert.ts
+  s_4f68abcfada930::t_05f5f13d74b138 135-137
+packages/config/src/schema.ts
+  s_4f68abcfada930::t_bae053cb45e6f7 429
+packages/config/src/types.ts
+  s_4f68abcfada930::t_4f89b4adbd7885 299-304
+packages/deploy-helpers/src/deploy/helpers/config-diffs.ts
+  s_4f68abcfada930::t_f5757ded76861e 289
+packages/workers-utils/src/config/environment.ts
+  s_4f68abcfada930::t_8e6621fdb1828c 1852-1857
+packages/workers-utils/src/config/validation.ts
+  s_4f68abcfada930::t_afbdb161d56d03 6766-6774,6792
+packages/workers-utils/tests/config/validation/normalize-and-validate-config.test.ts
+  s_4f68abcfada930::t_5777f43a48e709 11645,11663-11664,11690
+packages/wrangler/src/__tests__/deploy/config-args-merging.test.ts
+  s_4f68abcfada930::t_f0417020562e71 1360-1363,1368-1371
+packages/wrangler/src/__tests__/deploy/environments.test.ts
+  s_4f68abcfada930::t_894488444954b5 271,280
+packages/wrangler/src/__tests__/deploy/get-remote-config-diff.test.ts
+  s_4f68abcfada930::t_4eb4d7e6f7fd3a 626
+packages/wrangler/src/__tests__/preview.test.ts
+  s_4f68abcfada930::t_64edf963921216 4979-4982,4994-4997,5075
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "3f03ba6d9fb80584205f25be6e8fbd10282d0c51",
+  "prompts": {},
+  "sessions": {
+    "s_4f68abcfada930": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_fc0cf4cc0ffeq8n7y42Vj5kIqT",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Ibrahim Khajanchi <ikhajanchi@cloudflare.com>"
+    }
+  }
+}
